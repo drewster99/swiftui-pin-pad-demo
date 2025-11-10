@@ -1,5 +1,9 @@
 # SwiftUI PIN Pad Demo
 
+![Platform](https://img.shields.io/badge/platform-iOS%2018%2B%20%7C%20macOS%2015%2B-blue)
+![Swift](https://img.shields.io/badge/swift-6.0-orange)
+![License](https://img.shields.io/github/license/drewster99/swiftui-pin-pad-demo)
+
 A demonstration app showing how to use the [SwiftUI PIN Pad](https://github.com/drewster99/swiftui-pin-pad) package.
 
 <img src="screenshots/swiftui-pin-pad-demo.gif" width="402" alt="Demo App in Action">
