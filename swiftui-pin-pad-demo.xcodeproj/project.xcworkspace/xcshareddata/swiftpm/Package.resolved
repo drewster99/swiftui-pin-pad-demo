@@ -1,0 +1,15 @@
+{
+  "originHash" : "7676522106024d0466eedbf8733cf017e51227cc578228d52a6b6dc936fb1d2e",
+  "pins" : [
+    {
+      "identity" : "swiftui-pin-pad",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/drewster99/swiftui-pin-pad.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "53307e989eca224eb1ec28b8e4bdede8d71765b5"
+      }
+    }
+  ],
+  "version" : 3
+}
