@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "496847C02EBFFF1C000BF5D3"
-               BuildableName = "swiftui-pin-pad-demo.app"
-               BlueprintName = "swiftui-pin-pad-demo"
+               BuildableName = "swiftui-pin-pad-demo-swiftui.app"
+               BlueprintName = "swiftui-pin-pad-demo-swiftui"
                ReferencedContainer = "container:swiftui-pin-pad-demo.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -32,8 +32,8 @@
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
-      selectedDebuggerIdentifier = ""
-      selectedLauncherIdentifier = "Xcode.IDEFoundation.Launcher.PosixSpawn"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       launchStyle = "0"
       useCustomWorkingDirectory = "NO"
       ignoresPersistentStateOnLaunch = "NO"
@@ -45,8 +45,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "496847C02EBFFF1C000BF5D3"
-            BuildableName = "swiftui-pin-pad-demo.app"
-            BlueprintName = "swiftui-pin-pad-demo"
+            BuildableName = "swiftui-pin-pad-demo-swiftui.app"
+            BlueprintName = "swiftui-pin-pad-demo-swiftui"
             ReferencedContainer = "container:swiftui-pin-pad-demo.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -62,8 +62,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "496847C02EBFFF1C000BF5D3"
-            BuildableName = "swiftui-pin-pad-demo.app"
-            BlueprintName = "swiftui-pin-pad-demo"
+            BuildableName = "swiftui-pin-pad-demo-swiftui.app"
+            BlueprintName = "swiftui-pin-pad-demo-swiftui"
             ReferencedContainer = "container:swiftui-pin-pad-demo.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>

@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/drewster99/swiftui-pin-pad.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "53307e989eca224eb1ec28b8e4bdede8d71765b5"
+        "revision" : "3096f04f045f54ad748dff6d6c1f6edc5bde7989",
+        "version" : "1.0.1"
       }
     }
   ],

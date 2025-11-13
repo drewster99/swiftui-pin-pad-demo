@@ -11,9 +11,10 @@ import swiftui_pin_pad
 struct ContentView: View {
     @State private var showBackground: Bool = false
     @State private var isUnlocked: Bool = false
+    @State private var pin: String = ""
 
     var mainContent: some View {
-        SwiftUIPINPad(requiredLength: 5) {
+        SwiftUIPINPad(requiredLength: 5, pin: $pin) {
             Text("Enter a PIN or something")
         } onPINComplete: { pin in
             if pin == "12345" {
@@ -23,12 +24,16 @@ struct ContentView: View {
                 return .indicateInvalidPIN
             }
         }
-
     }
 
     var body: some View {
         VStack {
             HStack {
+                Button {
+                    pin = ""
+                } label: {
+                    Text("reset")
+                }
                 Spacer()
                 Toggle(isOn: $showBackground) {
                     Text("Show background")
