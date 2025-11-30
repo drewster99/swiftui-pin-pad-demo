@@ -17,7 +17,7 @@ class ViewController: UIViewController {
     @IBOutlet weak var statusLabel: UILabel!
     private var isUnlocked: Bool = false {
         didSet {
-            let text = isUnlocked ? "--- UNLOCKED ---" : "*** unlocked ***"
+            let text = isUnlocked ? "--- UNLOCKED ---" : "*** LOCKED! (use code 12345) ***"
             statusLabel?.text = text
         }
     }
